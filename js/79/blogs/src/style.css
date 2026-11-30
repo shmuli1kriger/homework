@@ -1,4 +1,12 @@
-
+body {
+  background-color: rgba(221, 204, 247, 0.681);
+}
+h1 {
+  text-align: center;
+  color: rgb(93, 52, 189);
+  margin-bottom: 1em;
+  font-size: 42px;
+}
 .userCard {
   border: 1px solid black;
   margin: 1em;
@@ -20,6 +28,7 @@
 }
 .postsCompName, .postsUserName {
   text-align: center;
+  color: rgb(158, 7, 118);
 }
 .post {
   border: 1px solid black;
@@ -27,4 +36,25 @@
   padding: 1em;
   background-color: rgba(248, 241, 196, 0.685);
   cursor: pointer;
+}
+.postsTitle {
+  text-align: center;
+}
+.postsBody {
+  text-align: justify;
+}
+.commentsBut {
+  display: block;
+  margin: auto;
+}
+.butDiv {
+  text-align: center;
+}
+.postsPrevBut, .postsNextBut {
+  margin: 1em;
+}
+.commentDiv {
+  background-color: rgba(251, 248, 248, 0.881);
+  padding: 1em;
+  margin: .5em;
 }
