@@ -1,0 +1,8 @@
+.postsCompName, .postsUserName {
+  text-align: center;
+  color: #5C5842;
+}
+.backBut {
+  max-width: 30%;
+  padding: .25em;
+}

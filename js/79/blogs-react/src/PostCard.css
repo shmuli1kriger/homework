@@ -1,0 +1,25 @@
+.post {
+  width: 80%;
+  border: 1px solid black;
+  margin: 1em auto;
+  padding: 1em;
+  background-color: rgba(248, 241, 196, 0.685);
+  cursor: pointer;
+  border-radius: 8px;
+}
+.postsTitle {
+  text-align: center;
+}
+.postsBody {
+  text-align: justify;
+}
+.commentsBut {
+  display: block;
+  margin: auto;
+}
+.butDiv {
+  text-align: center;
+}
+.postsPrevBut, .postsNextBut {
+  margin: 1em;
+}

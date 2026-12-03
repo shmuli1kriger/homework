@@ -1,0 +1,7 @@
+.commentDiv {
+  width: 80%;
+  background-color: rgba(251, 248, 248, 0.881);
+  padding: 1em;
+  margin: .5em auto;
+  border-radius: 8px;
+}
