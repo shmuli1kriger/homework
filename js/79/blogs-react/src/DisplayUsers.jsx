@@ -29,20 +29,17 @@ export default function DisplayUsers({ users = [] }) {
     setPostsArray([]);
   };
 
-  if (currentUser) {
-    return (
-      <div>
+  const returnJsx = 
+    currentUser 
+    ? <div>
         <PostsHeader currentUser={currentUser} onBack={backToBlogs} />
         <PostCard key={currentUser.id} postsArray={postsArray} />
       </div>
-    );
-  }
-
-  return (
-    <div className="usersGrid">
+    : <div className="usersGrid">
       {users.map(user => (
         <UserCard key={user.id} user={user} onClick={() => handleCardClick(user)} />
       ))}
-    </div>
-  );
+    </div>;
+  
+  return returnJsx;
 }
