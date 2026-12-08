@@ -1,5 +1,5 @@
 import { useState } from "react";
-import PostCard from "./PostCard";
+import PostsCard from "./PostsCard";
 import UserCard from "./UserCard";
 import PostsHeader from "./PostsHeader";
 import "./DisplayUsers.css";
@@ -33,7 +33,7 @@ export default function DisplayUsers({ users = [] }) {
     currentUser 
     ? <div>
         <PostsHeader currentUser={currentUser} onBack={backToBlogs} />
-        <PostCard key={currentUser.id} postsArray={postsArray} />
+        <PostsCard key={currentUser.id} postsArray={postsArray} />
       </div>
     : <div className="usersGrid">
       {users.map(user => (

@@ -15,6 +15,7 @@ h1 {
 }
 button {
   background-color: #b8504292;
+  cursor: pointer;
 }
 .userCard {
   border: 1px solid 
@@ -55,7 +56,6 @@ button {
   margin: 1em auto;
   padding: 1em;
   background-color: rgba(248, 241, 196, 0.685);
-  cursor: pointer;
   border-radius: 8px;
 }
 .postsTitle {
