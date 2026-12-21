@@ -1,0 +1,25 @@
+.userCard {
+  border: 1px solid
+	rgba(218, 206, 152, 0.5)
+;
+  margin: 1em;
+  padding: 1em;
+  text-align: center;
+  background-color: rgba(248, 241, 196, 0.685);
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 1fr;
+  grid-template-rows: 1fr 5fr;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.userName {
+  grid-column: 1/3;
+  text-align: left;
+}
+.userWebsite {
+  grid-column: 3/-1;
+  text-align: right;
+}
+.userCompany {
+  grid-column: 2/4;
+}
